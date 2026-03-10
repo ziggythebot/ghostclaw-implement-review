@@ -1,3 +1,18 @@
+---
+name: implement-review
+description: Quality-gated code generation with parallel architecture and code reviews
+homepage: https://github.com/ziggythebot/ghostclaw-implement-review
+emoji: ✅
+tags: [code-quality, review, testing, ci-cd, validation, agent-workflow]
+metadata:
+  clawdbot:
+    requires:
+      bins:
+        - node
+        - npm
+        - git
+---
+
 # Implement-Review Loop
 
 **Optional skill** — adds a quality-gated implementation loop for code generation tasks. Inspired by Smithers' review loop pattern.
